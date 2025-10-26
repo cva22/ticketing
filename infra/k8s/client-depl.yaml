@@ -15,7 +15,8 @@ spec:
       containers:
         - name: client
           # image: us.gcr.io/ticketing-dev-407323/auth
-          image: ithive/client
+          # image: ithive/client
+          image: client
 ---
 apiVersion: v1
 kind: Service
